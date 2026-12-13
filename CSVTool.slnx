@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CSVErstellen/CSVErstellen/CSVErstellen.csproj" />
+  <Project Path="CSVFormatieren/CSVFormatieren/CSVFormatieren.csproj" />
+  <Project Path="CSVSharedLibrary/CSVSharedLibrary.csproj" Id="5f1b60c3-84d0-4735-be32-2d4864e4c8e0" />
+  <Project Path="CSVTool/CSVTool.csproj" Id="b70232f7-55e7-4868-8009-a47bb30ba772" />
+  <Project Path="CSVVergleichen/CSVVergleichen.csproj" Id="50465e1e-5d70-4605-a7fe-b53082cd29e2" />
+</Solution>
